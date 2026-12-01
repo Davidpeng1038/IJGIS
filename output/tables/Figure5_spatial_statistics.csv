@@ -1,0 +1,17 @@
+﻿case,statistic,value,p
+Taiwan,Moran's I (k = 3),0.484,0.0034
+Taiwan,Moran's I (k = 4),0.43,0.0035
+Taiwan,Moran's I (k = 5),0.445,0.0016
+California,Moran's I (k = 3),0.408,0.0013
+California,Moran's I (k = 4),0.316,0.0038
+California,Moran's I (k = 5),0.25,0.007
+Taiwan,"Pearson r (bias, log mean price)",-0.775,0.0003
+Taiwan,"Spearman rho (bias, log mean price)",-0.836,0.0
+Taiwan,Bias change per doubling of mean price (pp),-35.8,
+Taiwan,"Spearman rho (|bias|, distance to nearest hub)",-0.446,0.0728
+Taiwan,"Mean bias, Central (n = 5, failing = 2)",5.6,
+Taiwan,"Mean bias, North (n = 7, failing = 6)",-40.3,
+Taiwan,"Mean bias, South (n = 5, failing = 1)",19.0,
+California,"Mean bias, coastal and Bay Area (n = 17)",-36.1,
+California,"Mean bias, inland (n = 12)",-2.6,
+California,Mann–Whitney U (coastal vs inland),12.0,0.0001
