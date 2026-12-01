@@ -1,0 +1,47 @@
+unit,bias,fail,lisa,case
+Banqiao,-50.53183525389591,1,LL,Taiwan
+Changhua,27.494210615481947,0,ns,Taiwan
+Chiayi,11.29729819613903,0,HH,Taiwan
+Gangshan,34.483408946801404,0,HH,Taiwan
+Hsinchu,-34.460253296421115,1,ns,Taiwan
+Kaohsiung,61.30567344096482,1,ns,Taiwan
+Miaoli,5.014732733183643,0,ns,Taiwan
+Nangang,-70.86548123669733,1,LL,Taiwan
+Songshan,-27.05814476328457,1,LL,Taiwan
+Songzhu,-26.26193112418805,1,ns,Taiwan
+Taichung,-6.486470623085602,0,ns,Taiwan
+Tainan,7.472717761441711,0,HH,Taiwan
+Taipei,-72.15306142409516,1,LL,Taiwan
+Taoyuan,-27.573696806899832,1,LL,Taiwan
+Yingge,0.3939301481446168,0,HL,Taiwan
+Yunlin,28.36316957126509,1,ns,Taiwan
+Zuoying,-19.60136555212648,0,LH,Taiwan
+Shasta,7.875927660437894,0,ns,California
+Stanislaus,-19.527753898955595,1,ns,California
+Butte,2.500742840618406,0,ns,California
+Orange,-38.58934881727258,1,ns,California
+Riverside,-14.576265217291674,0,ns,California
+San Diego,-26.201568308596865,1,ns,California
+San Francisco,-55.65893657572512,1,LL,California
+San Mateo,-49.90461488023462,1,LL,California
+Santa Barbara,-37.99358153898511,1,ns,California
+Santa Cruz,-45.49235189724531,1,LL,California
+Solano,-18.196879617315044,0,ns,California
+Contra Costa,-29.35358330015938,0,ns,California
+Kern,24.070576673178397,0,ns,California
+Merced,-1.789657890900377,0,ns,California
+San Joaquin,-14.711784785089318,0,ns,California
+Tulare,19.287688914903764,0,ns,California
+Marin,-48.99710560256591,1,ns,California
+Monterey,-38.84080269882636,1,ns,California
+Placer,-27.105321840389703,1,ns,California
+Fresno,18.48342912739585,0,ns,California
+Humboldt,14.356474986089092,0,ns,California
+Los Angeles,-48.20518896933873,1,ns,California
+Sacramento,-16.21485277329155,0,ns,California
+San Bernardino,-9.36904780636728,0,ns,California
+Ventura,-37.64451293070053,1,ns,California
+Alameda,-31.511322088403272,1,LL,California
+San Luis Obispo,-40.30225604821775,1,ns,California
+Sonoma,-34.90151516285301,1,ns,California
+Santa Clara,-45.50691856765764,1,ns,California

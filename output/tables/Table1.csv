@@ -1,0 +1,9 @@
+﻿Validation design,Taiwan R²,Taiwan MAPE (%),California R²,California MAPE (%)
+Random five-fold,0.87,13.0,0.76,18.2
+Location-grouped five-fold,0.85,14.1,—,—
+Spatial-block five-fold,0.79,16.7,0.73,19.9
+Temporal holdout (final 20%),0.78,16.9,—,—
+Rolling origin (2018–2026),0.83,15.0,—,—
+Leave-one-city-out,-0.25,34.6,—,—
+Leave-one-group-out (station area / county),-0.18,32.9,-0.28,37.5
+Leave-one-group-out + future period,-0.64,38.8,—,—
