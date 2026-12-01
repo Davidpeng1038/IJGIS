@@ -10,6 +10,7 @@ This folder reproduces the figures and tables of the main text, section by secti
 | 3.4 Deployment-matched validation and the two-phase gate | Figure 2, Figure 3 (a, b) | `code/fig2.py`, `code/fig3.py` |
 | 4.1 Validation design determined the performance estimate | Table 1 | `code/table1.py` (Taiwan) + `code/california.py` |
 | 4.2 Failure came mainly from the price level | Table 2 | `code/table2.py` |
+| 4.2 Spatial information and deflation (Supplementary S17) | Table 1 rows 'coordinates and neighbour prices' and 'deflated target'; Table S17; values in `output/intermediate/s17_values.json` | `code/table_s17.py` |
 | 4.4 Calibration with few local labels | Table 3, Figure 4 | `code/table3_fig4.py`, `code/fig4.py` |
 | 4.5 Simulation study | Table 4 (and all 25 cells, Table S5) | `code/table4.py` |
 | 4.6 Spatial distribution of transfer error | Figure 5 (+ Moran's I, LISA) | `code/fig5.py` |
@@ -58,12 +59,14 @@ python run_all.py table2 fig5  # selected steps only
 | Table 1, Taiwan column | Identical (all 16 values). |
 | Table 1, California column | Rewritten implementation (`california.py`, described in Supplementary S10): R² 0.76 / 0.73 / −0.28 and MAPE 18.2 / 19.9 / 37.5% for random, spatial-block and leave-one-county-out, against 0.78 / 0.75 / −0.38 and 18.2 / 19.7 / 39.3% in the manuscript (original implementation). The rewrite gives 16 failing counties instead of 17. |
 | Table 2 | Identical (rounding differences ≤ 0.05). 9 of 17 station areas fail. |
+A clean run of `python run_all.py` (all steps, empty `output/` folder) took 37 min on a two-core machine: Table 1 about 5 min, Table 3 about 13 min, Table 2 about 4 min, Table S17 about 9 min, Table 4 about 15 min, figures under 1 min.
+| Table 1 spatial / deflated rows, Table S17 | Computed for V1.9: LOGO + coordinates and neighbour prices R² 0.33, MAPE 25.9%, 7 of 17 fail; LOGO + future deflated R² −0.81, MAPE 41.0%, mean drift −8.4 pp, 14 of 17 fail (12 without deflation). |
 | Table 3 | Identical except GPBoost (untuned) at *k* = 30 (32.7 vs 32.6). GPBoost results depend on the number of threads: with the default `OMP_NUM_THREADS=2` of `run_all.py` they match the manuscript within 0.1; with 1 thread they differ by up to 0.6 percentage points. |
 | Figure 4 | Byte-identical to the manuscript figure. |
 | Table 4 | Rewritten simulation (`table4.py`, design of Supplementary S5). Qualitative results agree (random five-fold R² 0.80–0.95; LOGO R² falls with σα; probe AUROC 0.93–1.00; AOA and adversarial AUROC near 0.5 for most cells), but cell values differ from the manuscript by up to 7 percentage points in the failure share and 0.6 in LOGO R² at δx = 2. All 25 cells are in `TableS5_all_cells.csv`. |
 | Figure 5 | Taiwan panel and statistics identical (Moran’s I 0.43 for k = 4; permutation p-values use a fixed seed, so they are reproducible but may differ slightly from the manuscript’s). The California panel uses the rewritten LOCO biases: Moran’s I 0.32 (manuscript 0.33); coastal and Bay Area mean bias −36.1% against −2.6% inland (manuscript −40.1% and −8.3%). |
 
-A clean run of `python run_all.py` (all steps, empty `output/` folder) took 37 min on a two-core machine: Table 1 about 5 min, Table 3 about 13 min, Table 2 about 4 min, Table 4 about 15 min, figures under 1 min.
+A clean run of `python run_all.py` (all steps, empty `output/` folder) took 37 min on a two-core machine: Table 1 about 5 min, Table 3 about 13 min, Table 2 about 4 min, Table S17 about 9 min, Table 4 about 15 min, figures under 1 min.
 
 ## How to cite
 

@@ -20,6 +20,7 @@ STEPS = [  # (name, script arguments, section and output)
     ("table1",      ["table1.py"],        "4.1  Table 1 (+ out-of-sample predictions used below)"),
     ("table3_fig4", ["table3_fig4.py"],   "4.4  Table 3 (+ calibration results used by Table 2)"),
     ("table2",      ["table2.py"],        "4.2  Table 2"),
+    ("table_s17",   ["table_s17.py"],     "4.2  Table 1 rows 9 and 11, Table S17"),
     ("fig4",        ["fig4.py"],          "4.4  Figure 4 (failing station areas from Table 2)"),
     ("table4",      ["table4.py", "2"],   "4.5  Table 4 and Table S5 (2 worker processes)"),
     ("fig5",        ["fig5.py"],          "4.6  Figure 5"),
