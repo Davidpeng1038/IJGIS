@@ -1,5 +1,7 @@
 # Deployment-matched validation for GeoAI: code, data and outputs
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24722295.svg)](https://doi.org/10.5281/zenodo.24722295)
+
 This folder reproduces the figures and tables of the main text, section by section.
 
 | Section | Output | Script |
@@ -62,3 +64,7 @@ python run_all.py table2 fig5  # selected steps only
 | Figure 5 | Taiwan panel and statistics identical (Moran’s I 0.43 for k = 4; permutation p-values use a fixed seed, so they are reproducible but may differ slightly from the manuscript’s). The California panel uses the rewritten LOCO biases: Moran’s I 0.32 (manuscript 0.33); coastal and Bay Area mean bias −36.1% against −2.6% inland (manuscript −40.1% and −8.3%). |
 
 A clean run of `python run_all.py` (all steps, empty `output/` folder) took 37 min on a two-core machine: Table 1 about 5 min, Table 3 about 13 min, Table 2 about 4 min, Table 4 about 15 min, figures under 1 min.
+
+## How to cite
+
+Peng, S.-C. (2026). *Deployment-matched validation for GeoAI: Code and data* (Version 1.0.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24722295

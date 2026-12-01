@@ -14,7 +14,8 @@ authors:
     orcid: "https://orcid.org/0009-0003-9048-0959"
 repository-code: "https://github.com/Davidpeng1038/IJGIS"
 license: MIT
-version: 1.0.0
+doi: "10.5281/zenodo.24722295"
+version: 1.0.1
 date-released: "2026-12-01"
 keywords:
   - GeoAI
