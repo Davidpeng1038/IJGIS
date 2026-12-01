@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+type: software
+title: "Deployment-Matched Validation for GeoAI: code and data"
+abstract: >-
+  Code, input data and outputs that reproduce Figures 1-5 and Tables 1-4 of
+  "Deployment-Matched Validation for GeoAI: Geographic Transferability as a
+  Scale-Consistency Problem". Run `python run_all.py` from the repository root.
+authors:
+  - family-names: Peng
+    given-names: Shih-Che
+    email: d11406004@o365.ttu.edu.tw
+    affiliation: "Department of Computer Science and Engineering, Tatung University, Taipei, Taiwan"
+    orcid: "https://orcid.org/0009-0003-9048-0959"
+repository-code: "https://github.com/Davidpeng1038/IJGIS"
+license: MIT
+version: 1.0.0
+date-released: "2026-12-01"
+keywords:
+  - GeoAI
+  - geographic transferability
+  - scale consistency
+  - deployment-matched validation
+  - model governance
