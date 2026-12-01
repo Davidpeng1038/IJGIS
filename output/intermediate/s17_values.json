@@ -1,0 +1,20 @@
+{
+ "LOGO+spatial pooled R2 (test period)": 0.3322,
+ "LOGO+spatial pooled MAPE (test period)": 25.9229,
+ "LOGO+spatial unit mean R2 (full period)": 0.0348,
+ "LOGO+spatial unit median R2": 0.2353,
+ "LOGO+spatial failing units": 7.0,
+ "Nangang bias (%)": 24.1491,
+ "Songshan bias (%)": -1.6611,
+ "Spearman rho |bias| vs distance to nearest hub (spatial)": 0.3292,
+ "p": 0.1969,
+ "LOGO+future pooled R2 nominal": -0.6427,
+ "LOGO+future pooled MAPE nominal": 38.7537,
+ "LOGO+future pooled R2 deflated": -0.8125,
+ "LOGO+future pooled MAPE deflated": 41.049,
+ "mean drift nominal (pp)": -9.1551,
+ "mean drift deflated (pp)": -8.3562,
+ "stations with negative drift, deflated": 16.0,
+ "failing units LOGO+future nominal": 12.0,
+ "failing units LOGO+future deflated": 14.0
+}
